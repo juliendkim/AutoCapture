@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Sandbox 비활성화: CGEvent 마우스 시뮬레이션에 필수 -->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+
+	<!-- 화면 녹화 (SCScreenshotManager) -->
+	<key>com.apple.security.screen-recording</key>
+	<true/>
+
+	<!-- 파일 읽기/쓰기 -->
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+</dict>
+</plist>
